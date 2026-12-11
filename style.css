@@ -294,3 +294,12 @@ body[data-theme="dark"] .theme-toggle:hover {
     border-color: var(--line);
   }
 }
+/* Temporarily hide Employment section */
+#employment {
+  display: none !important;
+}
+
+/* Hide Employment navigation link */
+a[href="#employment"] {
+  display: none !important;
+}
