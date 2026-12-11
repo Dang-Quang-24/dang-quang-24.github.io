@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Profile photo placeholder</title>
+  <desc id="desc">A calm blue-grey placeholder image with the initials DQ.</desc>
+  <rect width="640" height="480" fill="#e8eef3"/>
+  <circle cx="320" cy="190" r="88" fill="#c5d3df"/>
+  <path d="M154 480c14-104 74-157 166-157s152 53 166 157" fill="#c5d3df"/>
+  <text x="320" y="445" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#34546d" letter-spacing="4">DQ</text>
+</svg>
