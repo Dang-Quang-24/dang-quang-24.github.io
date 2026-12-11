@@ -39,4 +39,56 @@
       if (emptyMessage) emptyMessage.hidden = visibleCount !== 0;
     });
   }
+    // ===================================
+  // LIGHT / DARK MODE
+  // ===================================
+
+  const themeToggle = document.querySelector('#theme-toggle');
+
+  // Load saved theme
+  const savedTheme = localStorage.getItem('academic-theme');
+
+  if (savedTheme === 'dark') {
+    document.body.setAttribute('data-theme', 'dark');
+  }
+
+  // Update button label
+  function updateThemeButton() {
+    const isDark =
+      document.body.getAttribute('data-theme') === 'dark';
+
+    if (themeToggle) {
+      themeToggle.textContent = isDark ? '☀ Light' : '☾ Dark';
+
+      themeToggle.setAttribute(
+        'aria-label',
+        isDark ? 'Switch to light mode' : 'Switch to dark mode'
+      );
+
+      themeToggle.setAttribute(
+        'aria-pressed',
+        String(isDark)
+      );
+    }
+  }
+
+  // Toggle theme when clicked
+  if (themeToggle) {
+    updateThemeButton();
+
+    themeToggle.addEventListener('click', function () {
+      const isDark =
+        document.body.getAttribute('data-theme') === 'dark';
+
+      if (isDark) {
+        document.body.removeAttribute('data-theme');
+        localStorage.setItem('academic-theme', 'light');
+      } else {
+        document.body.setAttribute('data-theme', 'dark');
+        localStorage.setItem('academic-theme', 'dark');
+      }
+
+      updateThemeButton();
+    });
+  }
 })();
