@@ -516,6 +516,196 @@ body[data-theme="dark"] .palette-option:hover {
     font-size: 13px;
   }
 }
+/* =====================================
+   ACADEMIC PROFILE HERO - REFERENCE STYLE
+===================================== */
+
+#home.hero {
+  background: #17142E !important;
+  color: #F4F1FA !important;
+  padding: 48px 0;
+  min-height: 377px;
+}
+
+.hero-profile-grid {
+  width: calc(100% - 100px);
+  max-width: 1505px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 282px minmax(0, 1fr);
+  align-items: center;
+  gap: 55px;
+}
+
+/* PROFILE PHOTO */
+
+.hero-photo {
+  width: 282px;
+  height: 282px;
+}
+
+.hero-profile-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 1px solid #403B57;
+  box-shadow: 0 5px 15px #0003;
+}
+
+/* PROFILE INFORMATION */
+
+.hero-info {
+  min-width: 0;
+}
+
+.hero-info h1 {
+  color: #F5F1FA !important;
+  font-size: 46px;
+  font-weight: 750;
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+
+.hero-position {
+  color: #F1EDF8;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.hero-affiliation {
+  color: #ACA5BF;
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0 0 27px;
+}
+
+/* EMAIL */
+
+.hero-email {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 27px;
+  color: #AFA7C2;
+}
+
+.hero-email a {
+  color: #9871EF !important;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero-email a:hover {
+  text-decoration: underline;
+}
+
+.preferred-label {
+  color: #A47BF5;
+  background: #30254B;
+  padding: 4px 7px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .6px;
+}
+
+/* SOCIAL ICON ROW */
+
+.hero-social-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 11px;
+}
+
+.hero-social-icon {
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+  background: #37334D;
+  color: #CCC6D9 !important;
+
+  font-size: 17px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition: all .2s ease;
+}
+
+.hero-social-icon:hover {
+  background: #51466B;
+  color: #FFFFFF !important;
+  transform: translateY(-3px);
+}
+
+.orcid-icon {
+  font-size: 15px;
+  border-radius: 50%;
+}
+
+.scholar-icon {
+  font-family: Georgia, serif;
+  font-size: 24px;
+}
+
+.cv-icon {
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.cv-updated {
+  color: #B9B1CB;
+  font-size: 14px;
+  margin-left: 0;
+  white-space: nowrap;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 800px) {
+
+  #home.hero {
+    padding: 35px 0;
+  }
+
+  .hero-profile-grid {
+    width: calc(100% - 40px);
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .hero-photo {
+    width: 220px;
+    height: 220px;
+  }
+
+  .hero-info h1 {
+    font-size: 34px;
+  }
+
+  .hero-position {
+    font-size: 17px;
+  }
+
+  .hero-affiliation {
+    font-size: 15px;
+  }
+
+  .cv-updated {
+    font-size: 12px;
+  }
+}
 /* Temporarily hide Employment section */
 #employment {
   display: none !important;
