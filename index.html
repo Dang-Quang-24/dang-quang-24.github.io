@@ -292,38 +292,161 @@
       </div>
     </section>
 
-    <section class="section section-white" id="publications">
-      <div class="container content-grid">
-        <div class="section-heading">
-          <p class="eyebrow">SELECTED WORK</p>
-          <h2>Publications</h2>
-          <p class="section-caption">Selected articles, books, conference papers and other scholarly outputs.</p>
+    
+<!-- PUBLICATION & PREPRINT SECTION -->
+<section class="section section-white" id="publications">
+
+  <div class="container content-grid">
+
+    <!-- SECTION TITLE -->
+    <div class="section-heading">
+      <p class="eyebrow">RESEARCH OUTPUTS</p>
+      <h2>Publication &amp; Preprint</h2>
+      <p class="section-caption">
+        Research manuscripts and published scholarly works.
+      </p>
+    </div>
+
+    <!-- SECTION CONTENT -->
+    <div class="section-body">
+
+      <!-- PREPRINTS -->
+      <div class="publication-group" id="preprints">
+
+        <h3 class="publication-group-title">
+          Preprints
+        </h3>
+
+        <div class="publication-tools">
+          <label class="sr-only" for="preprint-search">
+            Search preprints
+          </label>
+          <input
+            id="preprint-search"
+            type="search"
+            placeholder="Search preprints..."
+            autocomplete="off">
         </div>
-        <div class="section-body">
-          <div class="publication-tools">
-            <label class="sr-only" for="publication-search">Search publications</label>
-            <input id="publication-search" type="search" placeholder="Search publications…" autocomplete="off">
-          </div>
-          <div class="publication-list" id="publication-list">
-            <article class="publication-item" data-search="add your first publication journal article year doi">
-              <p class="pub-type">JOURNAL ARTICLE · [YEAR]</p>
-              <h3>[Title of your publication]</h3>
-              <p class="pub-authors">[Author list. Highlight your name if appropriate.]</p>
-              <p class="pub-venue"><em>[Journal / Publisher / Conference]</em>, [volume(issue)], [pages].</p>
-              <p class="pub-links"><a href="#contact">DOI / Paper link ↗</a></p>
-            </article>
-            <article class="publication-item" data-search="add second publication conference paper year doi">
-              <p class="pub-type">CONFERENCE PAPER · [YEAR]</p>
-              <h3>[Title of another publication]</h3>
-              <p class="pub-authors">[Author list]</p>
-              <p class="pub-venue"><em>[Conference / Proceedings]</em>, [location or publisher].</p>
-              <p class="pub-links"><a href="#contact">DOI / Paper link ↗</a></p>
-            </article>
-          </div>
-          <p class="empty-state" id="publication-empty" hidden>No matching publications found.</p>
+
+        <div class="publication-list" id="preprint-list">
+
+          <article class="publication-item"
+            data-search="preprint research manuscript year">
+
+            <p class="pub-type">PREPRINT · [YEAR]</p>
+
+            <h3>[Title of your preprint]</h3>
+
+            <p class="pub-authors">
+              <strong>Dang Quang Bui</strong>, [Co-authors]
+            </p>
+
+            <p class="pub-venue">
+              <em>[Preprint server / Repository]</em>
+            </p>
+
+            <p class="pub-links">
+              <a href="[PREPRINT-URL]"
+                 target="_blank" rel="noopener">
+                Preprint ↗
+              </a>
+            </p>
+
+          </article>
+
         </div>
+
+        <p class="empty-state" id="preprint-empty" hidden>
+          No matching preprints found.
+        </p>
+
       </div>
-    </section>
+
+      <!-- PUBLICATIONS -->
+      <div class="publication-group" id="published-works">
+
+        <h3 class="publication-group-title">
+          Publications
+        </h3>
+
+        <div class="publication-tools">
+          <label class="sr-only" for="publication-search">
+            Search publications
+          </label>
+          <input
+            id="publication-search"
+            type="search"
+            placeholder="Search publications..."
+            autocomplete="off">
+        </div>
+
+        <div class="publication-list" id="publication-list">
+
+          <article class="publication-item"
+            data-search="journal article research year doi">
+
+            <p class="pub-type">JOURNAL ARTICLE · [YEAR]</p>
+
+            <h3>[Title of your publication]</h3>
+
+            <p class="pub-authors">
+              [Co-author],
+              <strong>Dang Quang Bui</strong>,
+              [Co-author]
+            </p>
+
+            <p class="pub-venue">
+              <em>[Journal Name]</em>,
+              [Volume(Issue)], [Pages].
+            </p>
+
+            <p class="pub-links">
+              <a href="[DOI-URL]"
+                 target="_blank" rel="noopener">
+                DOI / Paper ↗
+              </a>
+            </p>
+
+          </article>
+
+          <article class="publication-item"
+            data-search="conference paper research year">
+
+            <p class="pub-type">CONFERENCE PAPER · [YEAR]</p>
+
+            <h3>[Title of conference paper]</h3>
+
+            <p class="pub-authors">
+              <strong>Dang Quang Bui</strong>,
+              [Co-authors]
+            </p>
+
+            <p class="pub-venue">
+              <em>[Conference / Proceedings]</em>,
+              [Publisher / Location].
+            </p>
+
+            <p class="pub-links">
+              <a href="[PAPER-URL]"
+                 target="_blank" rel="noopener">
+                Paper ↗
+              </a>
+            </p>
+
+          </article>
+
+        </div>
+
+        <p class="empty-state" id="publication-empty" hidden>
+          No matching publications found.
+        </p>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- END PUBLICATION & PREPRINT SECTION -->
 
   <section class="section section-white" id="lab-members">
 
