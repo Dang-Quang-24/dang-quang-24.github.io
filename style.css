@@ -771,7 +771,117 @@ body[data-theme="dark"] .palette-option:hover {
   font-size: 13px;
   line-height: 1.6;
 }
+/* =====================================
+   PALETTE SYSTEM - LIGHT AND DARK
+===================================== */
 
+/* LIGHT + VIOLET */
+body[data-palette="violet"]:not([data-theme="dark"]) {
+  --ink: #252039;
+  --muted: #756D86;
+  --blue: #8952E9;
+  --blue-dark: #683AC6;
+  --line: #E6DFF0;
+  --paper: #F7F5FB;
+  --white: #FFFFFF;
+  --soft: #F0ECF8;
+  --palette-accent: #9252F5;
+  --palette-soft: #F0ECF8;
+}
+
+/* LIGHT + INKBERRY */
+body[data-palette="inkberry"]:not([data-theme="dark"]) {
+  --ink: #302337;
+  --muted: #796B75;
+  --blue: #267C82;
+  --blue-dark: #1D6268;
+  --line: #EBDCD5;
+  --paper: #FFF8F1;
+  --white: #FFFCF7;
+  --soft: #FBE8DF;
+  --palette-accent: #DF5D4F;
+  --palette-soft: #FBE8DF;
+}
+
+/* DARK + VIOLET */
+body[data-theme="dark"][data-palette="violet"] {
+  --ink: #E8EDF5;
+  --muted: #AEBBD0;
+  --blue: #B899FF;
+  --blue-dark: #D0B8FF;
+  --line: #3B3153;
+  --paper: #101827;
+  --white: #172234;
+  --soft: #29213E;
+  --palette-accent: #A983FF;
+  --palette-soft: #36284F;
+}
+
+/* DARK + INKBERRY */
+body[data-theme="dark"][data-palette="inkberry"] {
+  --ink: #F5E9E5;
+  --muted: #C2ADAB;
+  --blue: #72B9B2;
+  --blue-dark: #A1D8D0;
+  --line: #493A43;
+  --paper: #151421;
+  --white: #211B31;
+  --soft: #382C38;
+  --palette-accent: #F6B5A4;
+  --palette-soft: #49313D;
+}
+
+/* Apply palette to all important elements */
+body[data-palette] {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+}
+
+body[data-palette] .site-header {
+  background: var(--paper) !important;
+  border-color: var(--line) !important;
+}
+
+body[data-palette] .section-white {
+  background: var(--white) !important;
+}
+
+body[data-palette] .profile-card,
+body[data-palette] .interest-card,
+body[data-palette] .member-card {
+  background: var(--white) !important;
+  border-color: var(--line) !important;
+}
+
+body[data-palette] .button-primary {
+  background: var(--palette-accent) !important;
+  border-color: var(--palette-accent) !important;
+}
+
+body[data-palette] .eyebrow,
+body[data-palette] .timeline-date,
+body[data-palette] .interest-number,
+body[data-palette] .member-role,
+body[data-palette] .pub-type {
+  color: var(--palette-accent) !important;
+}
+
+body[data-palette] .hero-email a,
+body[data-palette] .contact-body a,
+body[data-palette] .pub-links a {
+  color: var(--blue) !important;
+}
+
+/* Keep palette selector visible in both modes */
+body[data-palette] .palette-trigger {
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+body[data-theme="dark"][data-palette] .palette-trigger {
+  background: #293047;
+  color: #F5E9E5;
+}
 @media (max-width: 680px) {
   .member-grid {
     grid-template-columns: 1fr;
