@@ -426,6 +426,96 @@ body[data-theme="dark"] .palette-option:hover {
     width: 290px;
   }
 }
+/* =================================
+   CV ICON - PURPLE STYLE
+================================= */
+
+.cv-icon-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+
+.cv-icon-link {
+  display: flex;
+  width: 50px;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border-radius: 12px;
+  background: #37334d;
+  color: #f5f1ff !important;
+  transition: all 0.2s ease;
+}
+
+.cv-icon-link:hover {
+  background: #554477;
+  transform: translateY(-3px);
+}
+
+.cv-icon {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.cv-updated {
+  font-size: 14px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* =================================
+   ACADEMIC LINKS - NAVY STYLE
+================================= */
+
+.academic-links-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  padding: 16px 20px;
+  margin-top: 12px;
+  width: fit-content;
+  max-width: 100%;
+  background: #14243a;
+  border-radius: 8px;
+}
+
+.academic-links-bar a {
+  color: #aebbd0 !important;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.academic-links-bar a span {
+  color: #d59b54;
+  margin-left: 3px;
+}
+
+.academic-links-bar a:hover {
+  color: #ffffff !important;
+}
+
+@media (max-width: 600px) {
+  .cv-icon-row {
+    gap: 10px;
+  }
+
+  .academic-links-bar {
+    gap: 18px;
+    padding: 14px;
+  }
+
+  .academic-links-bar a {
+    font-size: 13px;
+  }
+}
 /* Temporarily hide Employment section */
 #employment {
   display: none !important;
