@@ -1369,3 +1369,22 @@ body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
 #home + aside.recruitment-banner {
     display: none !important;
 }
+/* Hide the entire Lab Members section */
+#lab-members {
+    display: none !important;
+}
+
+/* Hide Lab Members from navigation menu */
+#primary-nav a[href="#lab-members"] {
+    display: none !important;
+}
+
+/* Hide the entire Employment section */
+#employment {
+    display: none !important;
+}
+
+/* Hide Employment from navigation menu */
+#primary-nav a[href="#employment"] {
+    display: none !important;
+}
