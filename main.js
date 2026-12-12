@@ -186,7 +186,175 @@ if (paletteTrigger && paletteMenu) {
     }
   });
 }
+// =====================================
+// PERSISTENT COLOR PALETTE
+// =====================================
 
+const paletteTrigger =
+  document.getElementById('palette-trigger');
+
+const paletteMenu =
+  document.getElementById('palette-menu');
+
+const paletteLabel =
+  document.getElementById('active-palette-name');
+
+const paletteOptions =
+  document.querySelectorAll('[data-palette-choice]');
+
+const paletteColors = {
+  violet: {
+    name: 'Violet & Mist',
+    colors: [
+      '#9252F5',
+      '#F3EEF9',
+      '#171426',
+      '#ED655B',
+      '#F0B544'
+    ]
+  },
+
+  inkberry: {
+    name: 'Inkberry & Peach',
+    colors: [
+      '#211B31',
+      '#F6B5A4',
+      '#FFF6EC',
+      '#DF5D4F',
+      '#267C82'
+    ]
+  }
+};
+
+// Apply palette and save preference
+function applyAcademicPalette(name) {
+
+  if (!paletteColors[name]) {
+    name = 'violet';
+  }
+
+  const palette = paletteColors[name];
+
+  document.body.dataset.palette = name;
+
+  if (paletteLabel) {
+    paletteLabel.textContent = palette.name;
+  }
+
+  const swatches = document.querySelectorAll(
+    '#active-swatches i'
+  );
+
+  swatches.forEach((dot, index) => {
+    if (palette.colors[index]) {
+      dot.style.background = palette.colors[index];
+    }
+  });
+
+  paletteOptions.forEach(option => {
+
+    const selected =
+      option.dataset.paletteChoice === name;
+
+    option.setAttribute(
+      'aria-pressed',
+      String(selected)
+    );
+
+    const check =
+      option.querySelector('.palette-check');
+
+    if (check) {
+      check.textContent = selected ? '✓' : '';
+    }
+  });
+
+  try {
+    localStorage.setItem(
+      'academic-palette',
+      name
+    );
+  } catch (error) {
+    console.warn('Unable to save palette preference.');
+  }
+}
+
+// Restore previous user's palette
+let savedPalette = 'violet';
+
+try {
+  const storedPalette =
+    localStorage.getItem('academic-palette');
+
+  if (paletteColors[storedPalette]) {
+    savedPalette = storedPalette;
+  }
+} catch (error) {
+  console.warn('Unable to load palette preference.');
+}
+
+// Apply saved palette immediately
+applyAcademicPalette(savedPalette);
+
+// Open and close palette menu
+if (paletteTrigger && paletteMenu) {
+
+  paletteTrigger.addEventListener('click', () => {
+
+    paletteMenu.hidden = !paletteMenu.hidden;
+
+    paletteTrigger.setAttribute(
+      'aria-expanded',
+      String(!paletteMenu.hidden)
+    );
+  });
+
+  // Choose palette
+  paletteOptions.forEach(option => {
+
+    option.addEventListener('click', () => {
+
+      applyAcademicPalette(
+        option.dataset.paletteChoice
+      );
+
+      paletteMenu.hidden = true;
+
+      paletteTrigger.setAttribute(
+        'aria-expanded',
+        'false'
+      );
+    });
+  });
+
+  // Close when clicking outside
+  document.addEventListener('click', event => {
+
+    if (!event.target.closest('.palette-picker')) {
+
+      paletteMenu.hidden = true;
+
+      paletteTrigger.setAttribute(
+        'aria-expanded',
+        'false'
+      );
+    }
+  });
+
+  // Close with Escape
+  document.addEventListener('keydown', event => {
+
+    if (event.key === 'Escape') {
+
+      paletteMenu.hidden = true;
+
+      paletteTrigger.setAttribute(
+        'aria-expanded',
+        'false'
+      );
+    }
+  });
+}
       updateThemeButton();
     });
   }
