@@ -671,39 +671,26 @@ body[data-theme="dark"] .palette-option:hover {
   white-space: nowrap;
 }
 
-/* MOBILE RESPONSIVE */
+/* RESPONSIVE PROFILE FIX */
 
 @media (max-width: 800px) {
-
-  #home.hero {
-    padding: 35px 0;
+  #home .hero-profile-grid {
+    width: calc(100% - 40px) !important;
+    grid-template-columns: 1fr !important;
+    gap: 25px !important;
   }
 
-  .hero-profile-grid {
-    width: calc(100% - 40px);
-    grid-template-columns: 1fr;
-    gap: 28px;
+  #home .hero-photo {
+    width: 220px !important;
+    height: 220px !important;
   }
 
-  .hero-photo {
-    width: 220px;
-    height: 220px;
+  #home .hero-info h1 {
+    font-size: 34px !important;
   }
 
-  .hero-info h1 {
-    font-size: 34px;
-  }
-
-  .hero-position {
-    font-size: 17px;
-  }
-
-  .hero-affiliation {
-    font-size: 15px;
-  }
-
-  .cv-updated {
-    font-size: 12px;
+  #home .cv-updated {
+    white-space: normal !important;
   }
 }
 /* Temporarily hide Employment section */
