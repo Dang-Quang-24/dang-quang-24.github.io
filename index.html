@@ -38,6 +38,46 @@
         aria-pressed="false">
         ☾ Dark
       </button>
+      <!-- COLOR PALETTE SELECTOR -->
+<div class="palette-picker">
+  <button id="palette-trigger"
+          class="palette-trigger"
+          type="button"
+          aria-expanded="false">
+
+    <span class="palette-swatches violet-swatches">
+      <i></i><i></i><i></i><i></i><i></i>
+    </span>
+
+    <span id="active-palette-name">
+      Violet &amp; Mist
+    </span>
+
+    <span>⌄</span>
+  </button>
+
+  <div id="palette-menu" class="palette-menu" hidden>
+
+    <button class="palette-option"
+            data-palette-choice="violet">
+      <span class="palette-swatches violet-swatches">
+        <i></i><i></i><i></i><i></i><i></i>
+      </span>
+      <span>Violet &amp; Mist (default)</span>
+      <b class="palette-check">✓</b>
+    </button>
+
+    <button class="palette-option"
+            data-palette-choice="inkberry">
+      <span class="palette-swatches inkberry-swatches">
+        <i></i><i></i><i></i><i></i><i></i>
+      </span>
+      <span>Inkberry &amp; Peach</span>
+      <b class="palette-check"></b>
+    </button>
+
+  </div>
+</div>
     </div>
   </header>
 
@@ -53,11 +93,33 @@
             <a class="button button-primary" href="#publications">Explore publications</a>
             <a class="button button-secondary" href="#contact">Get in touch</a>
           </div>
-          <div class="social-links" aria-label="Professional links">
-            <a href="https://github.com/Dang-Quang-24" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-            <a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar <span aria-hidden="true">↗</span></a>
-            <a href="https://orcid.org/" target="_blank" rel="noopener">ORCID <span aria-hidden="true">↗</span></a>
-            <!-- Replace the links above with your own academic profile URLs. -->
+          <!-- CV ICON -->
+<div class="cv-icon-row">
+  <a href="cv.pdf"
+     class="cv-icon-link"
+     target="_blank"
+     rel="noopener"
+     aria-label="Download Curriculum Vitae">
+    <span class="cv-icon">CV</span>
+  </a>
+
+  <span class="cv-updated">
+    CV last updated: ......
+  </span>
+</div>
+
+<!-- ACADEMIC PROFILE LINKS -->
+<div class="academic-links-bar">
+  <a href="https://scholar.google.com/citations?user=YOUR_ID"
+     target="_blank" rel="noopener">
+    Google Scholar <span>↗</span>
+  </a>
+
+  <a href="https://orcid.org/YOUR-ORCID"
+     target="_blank" rel="noopener">
+    ORCID <span>↗</span>
+  </a>
+</div>
           </div>
         </div>
         <aside class="profile-card" aria-label="Profile summary">
@@ -240,14 +302,6 @@
         </div>
       </div>
     </section>
-
-    <section class="section cv-section" id="cv">
-      <div class="container cv-inner">
-        <div><p class="eyebrow">CURRICULUM VITAE</p><h2>More about my background</h2><p>Upload your CV PDF to the website repository and add its link here when it is ready.</p></div>
-        <a class="button button-light" href="#contact">Request my CV <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
     <section class="section" id="contact">
       <div class="container content-grid">
         <div class="section-heading"><p class="eyebrow">SAY HELLO</p><h2>Contact</h2></div>
