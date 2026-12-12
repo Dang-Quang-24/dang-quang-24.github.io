@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic homepage of Dang Quang Bui — profile, education, research, publications, teaching, academic activities and OLab opportunities.">
+  <meta name="author" content="Dang Quang Bui">
+  <meta name="theme-color" content="#fff6ec">
+  <title>Dang Quang Bui | Academic Homepage</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Dang Quang Bui home">DQ<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Open navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#employment">Employment</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#lab-members">Lab Members</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#activities">Activities</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="palette-picker">
+          <button id="palette-trigger"
+                  class="palette-trigger"
+                  type="button"
+                  aria-label="Choose color palette"
+                  aria-haspopup="true"
+                  aria-expanded="false">
+            <span class="palette-swatches inkberry-swatches" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i>
+            </span>
+            <span id="active-palette-name" class="sr-only">Inkberry &amp; Peach</span>
+          </button>
+          <div id="palette-menu" class="palette-menu" hidden>
+            <button class="palette-option" data-palette-choice="inkberry" type="button">
+              <span class="palette-swatches inkberry-swatches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+              <span>Inkberry &amp; Peach</span>
+              <b class="palette-check">✓</b>
+            </button>
+            <button class="palette-option" data-palette-choice="violet" type="button">
+              <span class="palette-swatches violet-swatches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+              <span>Violet &amp; Mist</span>
+              <b class="palette-check"></b>
+            </button>
+          </div>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button"
+                aria-label="Switch to dark mode" aria-pressed="false">☾ Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+  <section class="hero section" id="home">
+
+  <div class="hero-profile-grid">
+
+    <!-- LEFT: PROFILE PHOTO -->
+    <div class="hero-photo">
+      <img
+        src="profile-placeholder.svg"
+        alt="Dang Quang Bui"
+        class="hero-profile-image">
+    </div>
+
+    <!-- RIGHT: PROFILE INFORMATION -->
+    <div class="hero-info">
+
+      <h1>Dang Quang Bui</h1>
+
+      <p class="hero-position">
+        [Academic Title / Position]
+      </p>
+
+      <p class="hero-affiliation">
+        [Department / Faculty], [University / Institution],
+        [City, Country]
+      </p>
+
+      <!-- EMAIL -->
+      <div class="hero-email">
+
+  <svg viewBox="0 0 24 24"
+       width="21" height="21"
+       fill="currentColor">
+    <path d="M2 4h20v16H2V4zm10 9L4 7v11h16V7l-8 6zm0-2l8-5H4l8 5z"/>
+  </svg>
+
+  <a href="mailto:email1@example.com">
+    email1@example.com
+  </a>
+
+  <span class="preferred-label">PREFERRED</span>
+
+  <span class="email-separator">/</span>
+
+  <a href="mailto:email2@example.com">
+    email2@example.com
+  </a>
+
+  <span class="email-separator">/</span>
+
+  <a href="mailto:email3@example.com">
+    email3@example.com
+  </a>
+
+</div>
+
+      <!-- SOCIAL ICONS + CV -->
+      <div class="hero-social-row">
+
+        <a class="hero-social-icon"
+           href="https://www.linkedin.com/in/YOUR-ID"
+           target="_blank"
+           rel="noopener"
+           aria-label="LinkedIn">
+          in
+        </a>
+
+        <a class="hero-social-icon orcid-icon"
+           href="https://orcid.org/YOUR-ORCID"
+           target="_blank"
+           rel="noopener"
+           aria-label="ORCID">
+          iD
+        </a>
+
+        <a class="hero-social-icon"
+           href="https://www.semanticscholar.org/author/YOUR-ID"
+           target="_blank"
+           rel="noopener"
+           aria-label="Semantic Scholar">
+          SC
+        </a>
+
+        <a class="hero-social-icon scholar-icon"
+           href="https://scholar.google.com/citations?user=YOUR-ID"
+           target="_blank"
+           rel="noopener"
+           aria-label="Google Scholar">
+          g
+        </a>
+
+        <a class="hero-social-icon cv-icon"
+           href="cv.pdf"
+           target="_blank"
+           rel="noopener"
+           aria-label="Download CV">
+          CV
+        </a>
+
+        <span class="cv-updated">
+          CV last updated: [Month Year]
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <aside class="recruitment-banner" aria-label="Recruitment announcement">
+    <div class="recruitment-banner-copy">
+      <p class="recruitment-kicker">JOIN THE RESEARCH GROUP</p>
+      <p><strong>Recruiting Research Assistants (RA), Programming Engineers (PE), and PhD candidates.</strong>
+        <a href="#lab-members">See recruitment opportunities and application details <span aria-hidden="true">↗</span></a>
+      </p>
+    </div>
+  </aside>
+
+    <section class="section section-white" id="about">
+      <div class="container content-grid">
+        <div class="section-heading">
+          <p class="eyebrow">PROFILE</p>
+          <h2>About me</h2>
+        </div>
+        <div class="section-body">
+          <p class="lead">I am [your name and current position] at [your institution].</p>
+          <p>My work focuses on [describe your research, professional practice or teaching interests]. I am particularly interested in [topic one], [topic two] and [topic three]. This website provides an overview of my education, professional experience, research, publications, teaching and academic activities.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container content-grid">
+        <div class="section-heading">
+          <p class="eyebrow">ACADEMIC BACKGROUND</p>
+          <h2>Education</h2>
+          <p class="section-caption">Degrees, qualifications and academic training.</p>
+        </div>
+        <div class="section-body">
+          <div class="timeline-item">
+            <span class="timeline-date">[YEAR–YEAR]</span>
+            <div>
+              <h3>[Ph.D. / Doctoral degree and field]</h3>
+              <p>[University / Institution] · [City, Country]</p>
+              <p class="muted">Dissertation: [Thesis title] · Supervisor: [Name, if applicable]</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">[YEAR–YEAR]</span>
+            <div>
+              <h3>[Master's degree and field]</h3>
+              <p>[University / Institution] · [City, Country]</p>
+              <p class="muted">Thesis: [Thesis title or specialisation, if applicable]</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">[2019-2022]</span>
+            <div>
+              <h3>B.S. in Mathematical Education Teacher</h3>
+              <p> Hanoi National University of Education · Hanoi, Vietnam</p>
+              <p class="muted"> GPA: 3.94/4.00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="employment">
+      <div class="container content-grid">
+        <div class="section-heading">
+          <p class="eyebrow">PROFESSIONAL EXPERIENCE</p>
+          <h2>Employment</h2>
+          <p class="section-caption">Current and previous academic or professional appointments.</p>
+        </div>
+        <div class="section-body">
+          <div class="timeline-item">
+            <span class="timeline-date">[YEAR–PRESENT]</span>
+            <div>
+              <h3>[Current academic title / Position]</h3>
+              <p>[Department / Faculty] · [University / Institution]</p>
+              <p class="muted">[Briefly describe your responsibilities, research role or main contributions.]</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">[YEAR–YEAR]</span>
+            <div>
+              <h3>[Previous position / Appointment]</h3>
+              <p>[Department / Organisation] · [University / Institution]</p>
+              <p class="muted">[Briefly describe your role and responsibilities.]</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">[YEAR–YEAR]</span>
+            <div>
+              <h3>[Earlier position / Research experience]</h3>
+              <p>[Department / Organisation] · [University / Institution]</p>
+              <p class="muted">[Add a short description, or remove this entry if not needed.]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <div class="container content-grid">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I STUDY</p>
+          <h2>Research interests</h2>
+        </div>
+        <div class="section-body">
+          <div class="interest-grid">
+            <article class="interest-card"><span class="interest-number">01</span><h3>[Research area one]</h3><p>Briefly describe the questions or problems you explore in this area.</p></article>
+            <article class="interest-card"><span class="interest-number">02</span><h3>[Research area two]</h3><p>Briefly describe the methods, topics or applications that interest you.</p></article>
+            <article class="interest-card"><span class="interest-number">03</span><h3>[Research area three]</h3><p>Add another topic, collaboration area or professional interest.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+
+
+<!-- PUBLICATION & PREPRINT SECTION -->
+<section class="section section-white" id="publications">
+
+  <div class="container content-grid">
+
+    <!-- SECTION TITLE -->
+    <div class="section-heading">
+      <p class="eyebrow">RESEARCH OUTPUTS</p>
+      <h2>Publication &amp; Preprint</h2>
+      <p class="section-caption">
+        Research manuscripts and published scholarly works.
+      </p>
+    </div>
+
+    <!-- SECTION CONTENT -->
+    <div class="section-body">
+
+      <!-- PREPRINTS -->
+      <div class="publication-group" id="preprints">
+
+        <h3 class="publication-group-title">
+          Preprints
+        </h3>
+
+        <div class="publication-tools">
+          <label class="sr-only" for="preprint-search">
+            Search preprints
+          </label>
+          <input
+            id="preprint-search"
+            type="search"
+            placeholder="Search preprints..."
+            autocomplete="off">
+        </div>
+
+        <div class="publication-list" id="preprint-list">
+
+          <article class="publication-item"
+            data-search="preprint research manuscript year">
+
+            <p class="pub-type">PREPRINT · [YEAR]</p>
+
+            <h3>[Title of your preprint]</h3>
+
+            <p class="pub-authors">
+              <strong>Dang Quang Bui</strong>, [Co-authors]
+            </p>
+
+            <p class="pub-venue">
+              <em>[Preprint server / Repository]</em>
+            </p>
+
+            <p class="pub-links">
+              <a href="[PREPRINT-URL]"
+                 target="_blank" rel="noopener">
+                Preprint ↗
+              </a>
+            </p>
+
+          </article>
+
+        </div>
+
+        <p class="empty-state" id="preprint-empty" hidden>
+          No matching preprints found.
+        </p>
+
+      </div>
+
+      <!-- PUBLICATIONS -->
+      <div class="publication-group" id="published-works">
+
+        <h3 class="publication-group-title">
+          Publications
+        </h3>
+
+        <div class="publication-tools">
+          <label class="sr-only" for="publication-search">
+            Search publications
+          </label>
+          <input
+            id="publication-search"
+            type="search"
+            placeholder="Search publications..."
+            autocomplete="off">
+        </div>
+
+        <div class="publication-list" id="publication-list">
+
+          <article class="publication-item"
+            data-search="journal article research year doi">
+
+            <p class="pub-type">JOURNAL ARTICLE · [YEAR]</p>
+
+            <h3>[Title of your publication]</h3>
+
+            <p class="pub-authors">
+              [Co-author],
+              <strong>Dang Quang Bui</strong>,
+              [Co-author]
+            </p>
+
+            <p class="pub-venue">
+              <em>[Journal Name]</em>,
+              [Volume(Issue)], [Pages].
+            </p>
+
+            <p class="pub-links">
+              <a href="[DOI-URL]"
+                 target="_blank" rel="noopener">
+                DOI / Paper ↗
+              </a>
+            </p>
+
+          </article>
+
+          <article class="publication-item"
+            data-search="conference paper research year">
+
+            <p class="pub-type">CONFERENCE PAPER · [YEAR]</p>
+
+            <h3>[Title of conference paper]</h3>
+
+            <p class="pub-authors">
+              <strong>Dang Quang Bui</strong>,
+              [Co-authors]
+            </p>
+
+            <p class="pub-venue">
+              <em>[Conference / Proceedings]</em>,
+              [Publisher / Location].
+            </p>
+
+            <p class="pub-links">
+              <a href="[PAPER-URL]"
+                 target="_blank" rel="noopener">
+                Paper ↗
+              </a>
+            </p>
+
+          </article>
+
+        </div>
+
+        <p class="empty-state" id="publication-empty" hidden>
+          No matching publications found.
+        </p>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- END PUBLICATION & PREPRINT SECTION -->
+
+  <section class="section section-white" id="lab-members">
+
+  <div class="container content-grid">
+
+    <div class="section-heading">
+      <p class="eyebrow">OUR RESEARCH GROUP</p>
+      <h2>Lab Members</h2>
+      <p class="section-caption">
+        Meet our current members and alumni.
+      </p>
+    </div>
+
+    <div class="section-body">
+
+      <!-- RECRUITMENT: kept inside the original Lab Members section -->
+      <div class="lab-recruitment" id="lab-recruitment" aria-labelledby="recruitment-title">
+        <p class="eyebrow">JOIN THE RESEARCH GROUP</p>
+        <h3 class="lab-recruitment-title" id="recruitment-title">Recruitment opportunities</h3>
+        <p class="lab-recruitment-intro">I welcome enquiries from motivated Research Assistants (RA), Programming Engineers (PE), and prospective PhD candidates. Candidates with a strong background in mathematics, computer science, or a related field, and an interest in research, are encouraged to get in touch.</p>
+
+        <div class="opportunity-grid">
+          <article class="opportunity-card">
+            <span class="opportunity-label">RA</span>
+            <h3>Research Assistant</h3>
+            <p>Contribute to academic research through literature review, analytical work, numerical experiments, and the development or testing of algorithms.</p>
+            <p class="opportunity-requirement"><strong>Helpful background:</strong> Mathematics, computer science, or a related discipline. Programming experience is an advantage.</p>
+            <a class="opportunity-link" href="mailto:email1@example.com?subject=Research%20Assistant%20enquiry">Enquire about RA opportunities ↗</a>
+          </article>
+          <article class="opportunity-card">
+            <span class="opportunity-label">PE</span>
+            <h3>Programming Engineer</h3>
+            <p>Contribute to research software, algorithm implementation, computational experiments, and clear code documentation.</p>
+            <p class="opportunity-requirement"><strong>Helpful background:</strong> Strong programming skills and familiarity with scientific or numerical computing.</p>
+            <a class="opportunity-link" href="mailto:email1@example.com?subject=Programming%20Engineer%20enquiry">Enquire about PE opportunities ↗</a>
+          </article>
+          <article class="opportunity-card">
+            <span class="opportunity-label">PhD</span>
+            <h3>PhD candidates</h3>
+            <p>Prospective doctoral researchers interested in developing an independent research project within the group's research programme are welcome to get in touch.</p>
+            <p class="opportunity-requirement"><strong>Helpful background:</strong> Strong academic preparation in mathematics, computer science, or a closely related field.</p>
+            <a class="opportunity-link" href="mailto:email1@example.com?subject=PhD%20opportunity%20enquiry">Discuss PhD opportunities ↗</a>
+          </article>
+        </div>
+
+        <div class="application-note">
+          <div>
+            <h3>How to apply</h3>
+            <p>Please email your CV and a short introduction. Use <strong>“Application — [RA / PE / PhD]”</strong> as the subject line.</p>
+            <p class="application-email"><a href="mailto:email1@example.com">email1@example.com</a></p>
+          </div>
+          <a class="button button-primary" href="mailto:email1@example.com?subject=Research%20group%20application">Contact about opportunities</a>
+        </div>
+      </div>
+      <!-- END RECRUITMENT -->
+
+      <!-- CURRENT MEMBERS -->
+      <div class="member-group" id="lab-current">
+
+        <h3 class="member-group-title">
+          Current Members
+        </h3>
+
+        <div class="member-grid">
+
+          <article class="member-card">
+            <div class="member-avatar">S1</div>
+            <h3>[Student Name]</h3>
+            <p class="member-role">
+              PhD Student
+            </p>
+            <p class="member-research">
+              Research interests: [Research topic]
+            </p>
+          </article>
+
+          <article class="member-card">
+            <div class="member-avatar">S2</div>
+            <h3>[Student Name]</h3>
+            <p class="member-role">
+              Master's Student
+            </p>
+            <p class="member-research">
+              Research interests: [Research topic]
+            </p>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- ALUMNI -->
+      <div class="member-group" id="lab-alumni">
+
+        <h3 class="member-group-title">
+          Alumni
+        </h3>
+
+        <div class="member-grid">
+
+          <article class="member-card alumni-card">
+            <div class="member-avatar">A1</div>
+            <h3>[Former Member Name]</h3>
+            <p class="member-role">
+              Former Master's Student · [2023–2025]
+            </p>
+            <p class="member-research">
+              Current position: [Institution / Position]
+            </p>
+          </article>
+
+          <article class="member-card alumni-card">
+            <div class="member-avatar">A2</div>
+            <h3>[Former Member Name]</h3>
+            <p class="member-role">
+              Former Undergraduate Researcher · [2024–2025]
+            </p>
+            <p class="member-research">
+              Current position: [Institution / Position]
+            </p>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  
+    <section class="section" id="teaching">
+      <div class="container content-grid">
+        <div class="section-heading">
+          <p class="eyebrow">TEACHING &amp; SUPERVISION</p>
+          <h2>Teaching</h2>
+        </div>
+        <div class="section-body">
+          <div class="timeline-item"><span class="timeline-date">[YEAR–PRESENT]</span><div><h3>[Course name]</h3><p>[Programme / Department] · [University]</p><p class="muted">Add a short description of the course, your role and the level of students.</p></div></div>
+          <div class="timeline-item"><span class="timeline-date">2026-2031</span><div><h3>Teaching Assistant</h3><p>Department of Mathematical Science · Korea Advanced Institute of Science and Technology</p><p class="muted">MAS10002: Caculus II</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="activities">
+      <div class="container content-grid">
+        <div class="section-heading">
+          <p class="eyebrow">ACADEMIC CONTRIBUTIONS</p>
+          <h2>Activities &amp; recognition</h2>
+        </div>
+        <div class="section-body activity-columns">
+          <div>
+            <h3 class="subheading">Talks &amp; presentations</h3>
+            <div class="compact-item"><span>[YEAR]</span><p><strong>[Presentation title]</strong><br>[Conference / Seminar], [Location].</p></div>
+            <div class="compact-item"><span>[YEAR]</span><p><strong>[Presentation title]</strong><br>[Conference / Seminar], [Location].</p></div>
+          </div>
+          <div>
+            <h3 class="subheading">Awards &amp; service</h3>
+            <div class="compact-item"><span>[YEAR]</span><p><strong>[Award or honour]</strong><br>[Awarding organisation].</p></div>
+            <div class="compact-item"><span>[YEAR–PRESENT]</span><p><strong>[Academic service role]</strong><br>[Journal reviewing, committee, professional association, etc.].</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contact">
+      <div class="container content-grid">
+        <div class="section-heading"><p class="eyebrow">SAY HELLO</p><h2>Contact</h2></div>
+        <div class="section-body contact-body">
+          <p class="lead">I welcome academic discussions, research collaborations and opportunities to exchange ideas.</p>
+          <p><strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+          <p><strong>Institution:</strong> [University / Institution, Department]</p>
+          <p><strong>Address:</strong> [Office address, City, Country]</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><p>© <span id="year">2026</span> Dang Quang Bui. All rights reserved.</p><p>Built with HTML, CSS and GitHub Pages.</p><a href="#home">Back to top ↑</a></div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
