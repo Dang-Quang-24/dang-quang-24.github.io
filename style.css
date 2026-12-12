@@ -1374,9 +1374,9 @@ body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
 #primary-nav a[href="#employment"],
 #primary-nav a[href="#lab-members"] {
   display: inline-flex !important;
-}
+} */
 
 /* Temporarily hide recruitment banner */
 /*.recruitment-banner {
   display: none !important;
-} */
+} 
