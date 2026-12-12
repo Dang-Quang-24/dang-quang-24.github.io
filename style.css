@@ -1366,7 +1366,7 @@ body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
 
 /* RESTORE EMPLOYMENT & LAB MEMBERS */
 
-#employment,
+/*#employment,
 #lab-members {
   display: block !important;
 }
@@ -1375,3 +1375,8 @@ body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
 #primary-nav a[href="#lab-members"] {
   display: inline-flex !important;
 }
+
+/* Temporarily hide recruitment banner */
+/*.recruitment-banner {
+  display: none !important;
+} */
