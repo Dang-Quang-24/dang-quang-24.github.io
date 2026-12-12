@@ -1364,7 +1364,8 @@ body[data-theme="dark"] .lab-recruitment {
 body[data-theme="dark"] .lab-recruitment-title { color: var(--ink); }
 body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
 
-/* Temporarily hide recruitment banner */
-/*.recruitment-banner {
-  display: none !important;
-} 
+
+/* Hide recruitment banner below profile */
+#home + aside.recruitment-banner {
+    display: none !important;
+}
