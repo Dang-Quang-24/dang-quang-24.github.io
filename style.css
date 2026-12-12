@@ -1363,3 +1363,15 @@ body[data-theme="dark"] .lab-recruitment {
 }
 body[data-theme="dark"] .lab-recruitment-title { color: var(--ink); }
 body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
+
+/* RESTORE EMPLOYMENT & LAB MEMBERS */
+
+#employment,
+#lab-members {
+  display: block !important;
+}
+
+#primary-nav a[href="#employment"],
+#primary-nav a[href="#lab-members"] {
+  display: inline-flex !important;
+}
