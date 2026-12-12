@@ -693,3 +693,87 @@ body[data-theme="dark"] .palette-option:hover {
     white-space: normal !important;
   }
 }
+/* LAB MEMBER GROUPS */
+
+.member-group {
+  margin-bottom: 48px;
+}
+
+.member-group:last-child {
+  margin-bottom: 0;
+}
+
+.member-group-title {
+  font-size: 23px;
+  font-weight: 750;
+  color: var(--ink);
+  margin-bottom: 22px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--line);
+}
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.member-card {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--white);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.member-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px #00000012;
+}
+
+.alumni-card {
+  background: var(--soft);
+}
+
+.member-avatar {
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--soft);
+  color: var(--blue);
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.alumni-card .member-avatar {
+  background: var(--white);
+}
+
+.member-card h3 {
+  font-size: 18px;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+
+.member-role {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.member-research {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 680px) {
+  .member-grid {
+    grid-template-columns: 1fr;
+  }
+}
