@@ -81,60 +81,104 @@
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero section" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">ACADEMIC · RESEARCH · EDUCATION</p>
-          <h1>Dang Quang Bui</h1>
-          <p class="hero-role">[Academic title / Position] <span>·</span> [University / Institution]</p>
-          <p class="hero-intro">Welcome to my academic homepage. I am interested in [your main research area] and work on [one-sentence description of your research, teaching or professional interests].</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#publications">Explore publications</a>
-            <a class="button button-secondary" href="#contact">Get in touch</a>
-          </div>
-          <!-- CV ICON -->
-<div class="cv-icon-row">
-  <a href="cv.pdf"
-     class="cv-icon-link"
-     target="_blank"
-     rel="noopener"
-     aria-label="Download Curriculum Vitae">
-    <span class="cv-icon">CV</span>
-  </a>
+  <section class="hero section" id="home">
 
-  <span class="cv-updated">
-    CV last updated: ......
-  </span>
-</div>
+  <div class="hero-profile-grid">
 
-<!-- ACADEMIC PROFILE LINKS -->
-<div class="academic-links-bar">
-  <a href="https://scholar.google.com/citations?user=YOUR_ID"
-     target="_blank" rel="noopener">
-    Google Scholar <span>↗</span>
-  </a>
+    <!-- LEFT: PROFILE PHOTO -->
+    <div class="hero-photo">
+      <img
+        src="profile-placeholder.svg"
+        alt="Dang Quang Bui"
+        class="hero-profile-image">
+    </div>
 
-  <a href="https://orcid.org/YOUR-ORCID"
-     target="_blank" rel="noopener">
-    ORCID <span>↗</span>
-  </a>
-</div>
-          </div>
-        </div>
-        <aside class="profile-card" aria-label="Profile summary">
-          <div class="portrait-wrap">
-            <img class="portrait" src="profile-placeholder.svg" alt="Profile photo placeholder with the initials DQ">
-          </div>
-          <h2>Dang Quang Bui</h2>
-          <p class="profile-subtitle">[Department / Faculty]</p>
-          <div class="profile-rule"></div>
-          <p class="profile-detail"><span class="detail-label">Affiliation</span>[University / Institution]</p>
-          <p class="profile-detail"><span class="detail-label">Location</span>[City, Country]</p>
-          <p class="profile-detail"><span class="detail-label">Email</span><a href="mailto:your.email@example.com">your.email@example.com</a></p>
-        </aside>
+    <!-- RIGHT: PROFILE INFORMATION -->
+    <div class="hero-info">
+
+      <h1>Dang Quang Bui</h1>
+
+      <p class="hero-position">
+        [Academic Title / Position]
+      </p>
+
+      <p class="hero-affiliation">
+        [Department / Faculty], [University / Institution],
+        [City, Country]
+      </p>
+
+      <!-- EMAIL -->
+      <div class="hero-email">
+
+        <svg viewBox="0 0 24 24"
+             width="21" height="21"
+             fill="currentColor"
+             aria-hidden="true">
+          <path d="M2 4h20v16H2V4zm10 9L4 7v11h16V7l-8 6zm0-2l8-5H4l8 5z"/>
+        </svg>
+
+        <a href="mailto:your.email@example.com">
+          your.email@example.com
+        </a>
+
+        <span class="preferred-label">PREFERRED</span>
+
       </div>
-    </section>
+
+      <!-- SOCIAL ICONS + CV -->
+      <div class="hero-social-row">
+
+        <a class="hero-social-icon"
+           href="https://www.linkedin.com/in/YOUR-ID"
+           target="_blank"
+           rel="noopener"
+           aria-label="LinkedIn">
+          in
+        </a>
+
+        <a class="hero-social-icon orcid-icon"
+           href="https://orcid.org/YOUR-ORCID"
+           target="_blank"
+           rel="noopener"
+           aria-label="ORCID">
+          iD
+        </a>
+
+        <a class="hero-social-icon"
+           href="https://www.semanticscholar.org/author/YOUR-ID"
+           target="_blank"
+           rel="noopener"
+           aria-label="Semantic Scholar">
+          SC
+        </a>
+
+        <a class="hero-social-icon scholar-icon"
+           href="https://scholar.google.com/citations?user=YOUR-ID"
+           target="_blank"
+           rel="noopener"
+           aria-label="Google Scholar">
+          g
+        </a>
+
+        <a class="hero-social-icon cv-icon"
+           href="cv.pdf"
+           target="_blank"
+           rel="noopener"
+           aria-label="Download CV">
+          CV
+        </a>
+
+        <span class="cv-updated">
+          CV last updated: [Month Year]
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
 
     <section class="section section-white" id="about">
       <div class="container content-grid">
