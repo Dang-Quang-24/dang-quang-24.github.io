@@ -887,6 +887,29 @@ body[data-theme="dark"][data-palette] .palette-trigger {
     grid-template-columns: 1fr;
   }
 }
+/* PUBLICATION & PREPRINT GROUPS */
+
+.publication-group {
+  margin-bottom: 55px;
+}
+
+.publication-group:last-child {
+  margin-bottom: 0;
+}
+
+.publication-group-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: var(--ink);
+  padding-bottom: 13px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--line);
+}
+
+.publication-group .publication-tools {
+  margin-bottom: 12px;
+}
 #employment {
   display: none !important;
 }
