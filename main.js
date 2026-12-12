@@ -87,6 +87,105 @@
         document.body.setAttribute('data-theme', 'dark');
         localStorage.setItem('academic-theme', 'dark');
       }
+    // =================================
+// INDEPENDENT COLOR PALETTE
+// =================================
+
+const paletteTrigger = document.getElementById('palette-trigger');
+const paletteMenu = document.getElementById('palette-menu');
+const paletteLabel = document.getElementById('active-palette-name');
+
+const paletteOptions = document.querySelectorAll(
+  '[data-palette-choice]'
+);
+
+const paletteNames = {
+  violet: 'Violet & Mist',
+  inkberry: 'Inkberry & Peach'
+};
+
+function setAcademicPalette(name) {
+
+  if (!paletteNames[name]) name = 'violet';
+
+  document.body.setAttribute('data-palette', name);
+
+  paletteLabel.textContent = paletteNames[name];
+
+  paletteOptions.forEach(option => {
+    const selected =
+      option.dataset.paletteChoice === name;
+
+    option.setAttribute(
+      'aria-pressed',
+      String(selected)
+    );
+
+    option.querySelector('.palette-check').textContent =
+      selected ? '✓' : '';
+  });
+
+  try {
+    localStorage.setItem('academic-palette', name);
+  } catch (error) {
+    console.warn('Palette preference could not be saved.');
+  }
+}
+
+// Restore saved palette
+let savedPalette = 'violet';
+
+try {
+  savedPalette =
+    localStorage.getItem('academic-palette') || 'violet';
+} catch (error) {}
+
+if (paletteTrigger && paletteMenu) {
+
+  setAcademicPalette(savedPalette);
+
+  paletteTrigger.addEventListener('click', () => {
+    paletteMenu.hidden = !paletteMenu.hidden;
+
+    paletteTrigger.setAttribute(
+      'aria-expanded',
+      String(!paletteMenu.hidden)
+    );
+  });
+
+  paletteOptions.forEach(option => {
+    option.addEventListener('click', () => {
+      setAcademicPalette(option.dataset.paletteChoice);
+
+      paletteMenu.hidden = true;
+
+      paletteTrigger.setAttribute(
+        'aria-expanded',
+        'false'
+      );
+    });
+  });
+
+  document.addEventListener('click', event => {
+    if (!event.target.closest('.palette-picker')) {
+      paletteMenu.hidden = true;
+      paletteTrigger.setAttribute(
+        'aria-expanded',
+        'false'
+      );
+    }
+  });
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      paletteMenu.hidden = true;
+      paletteTrigger.setAttribute(
+        'aria-expanded',
+        'false'
+      );
+    }
+  });
+}
 
       updateThemeButton();
     });
