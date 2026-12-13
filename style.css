@@ -1364,6 +1364,54 @@ body[data-theme="dark"] .lab-recruitment {
 body[data-theme="dark"] .lab-recruitment-title { color: var(--ink); }
 body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
 
+/* SHOW ALL / SHOW LESS BUTTON */
+
+.show-more-toggle {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 14px;
+  padding: 4px 0;
+
+  border: none;
+  background: transparent;
+
+  color: var(--palette-accent, var(--blue));
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.show-more-toggle:hover {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+.show-more-toggle[hidden] {
+  display: none !important;
+}
+
+/* Teaching subsections */
+
+.teaching-subsection {
+  margin-bottom: 36px;
+}
+
+.teaching-subsection-title {
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  color: var(--ink);
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Temporarily hide Lecturer */
+#lecturer-teaching {
+  display: none !important;
+}
 
 /* Hide recruitment banner below profile */
 #home + aside.recruitment-banner {
