@@ -25,26 +25,116 @@
   const year = document.querySelector('#year');
   if (year) year.textContent = new Date().getFullYear();
 
-  // Publications search
-  const search = document.querySelector('#publication-search');
-  const publicationItems = [...document.querySelectorAll('.publication-item')];
-  const emptyMessage = document.querySelector('#publication-empty');
+ // =================================
+// SHOW MORE: PREPRINTS, PUBLICATIONS,
+// AND TEACHING
+// =================================
 
-  if (search && publicationItems.length) {
-    search.addEventListener('input', () => {
-      const query = search.value.trim().toLowerCase();
-      let shown = 0;
+function setupExpandableList({
+  listElement,
+  itemSelector,
+  label,
+  searchInput = null,
+  emptyMessage = null,
+  buttonParent = listElement
+}) {
+  if (!listElement || !buttonParent) return;
 
-      publicationItems.forEach(item => {
-        const text = `${item.textContent} ${item.dataset.search || ''}`.toLowerCase();
-        const visible = text.includes(query);
-        item.hidden = !visible;
-        if (visible) shown++;
-      });
+  const items = [...listElement.querySelectorAll(itemSelector)];
+  if (!items.length) return;
 
-      if (emptyMessage) emptyMessage.hidden = shown !== 0;
+  let expanded = false;
+
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'show-more-toggle';
+
+  button.addEventListener('click', () => {
+    expanded = !expanded;
+    render();
+  });
+
+  buttonParent.appendChild(button);
+
+  function render() {
+    const query = searchInput
+      ? searchInput.value.trim().toLowerCase()
+      : '';
+
+    const matchedItems = items.filter(item => {
+      const text = (
+        item.textContent + ' ' + (item.dataset.search || '')
+      ).toLowerCase();
+
+      return text.includes(query);
+    });
+
+    let visibleIndex = 0;
+
+    items.forEach(item => {
+      const matched = matchedItems.includes(item);
+
+      if (!matched) {
+        item.hidden = true;
+        return;
+      }
+
+      item.hidden = !expanded && visibleIndex >= 5;
+      visibleIndex++;
+    });
+
+    if (emptyMessage) {
+      emptyMessage.hidden = matchedItems.length !== 0;
+    }
+
+    button.hidden = matchedItems.length <= 5;
+
+    button.textContent = expanded
+      ? '− Show less'
+      : `+ Show all ${matchedItems.length} ${label}`;
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener('input', () => {
+      expanded = false;
+      render();
     });
   }
+
+  render();
+}
+
+// Preprints
+setupExpandableList({
+  listElement: document.querySelector('#preprint-list'),
+  itemSelector: '.publication-item',
+  label: 'preprints',
+  searchInput: document.querySelector('#preprint-search'),
+  emptyMessage: document.querySelector('#preprint-empty')
+});
+
+// Publications
+setupExpandableList({
+  listElement: document.querySelector('#publication-list'),
+  itemSelector: '.publication-item',
+  label: 'publications',
+  searchInput: document.querySelector('#publication-search'),
+  emptyMessage: document.querySelector('#publication-empty')
+});
+
+// Lecturer
+setupExpandableList({
+  listElement: document.querySelector('#lecturer-list'),
+  itemSelector: '.timeline-item',
+  label: 'lecturer entries'
+});
+
+// Teaching Assistant
+setupExpandableList({
+  listElement: document.querySelector('#assistant-list'),
+  itemSelector: '.timeline-item',
+  label: 'teaching assistant entries'
+});
 
   // Save and restore preferences safely
   const readSetting = (key, fallback) => {
