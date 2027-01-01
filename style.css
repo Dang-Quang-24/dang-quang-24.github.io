@@ -1425,10 +1425,6 @@ body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
   border-bottom: 1px solid var(--line);
 }
 
-/* Temporarily hide Lecturer */
-#lecturer-teaching {
-  display: none !important;
-}
 
 
 
