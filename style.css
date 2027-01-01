@@ -1481,5 +1481,11 @@ body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
     }
 }
 
-
+/* Remove unwanted horizontal line above Employment on desktop */
+@media (min-width: 681px) {
+    .education-employment-column + .education-employment-column {
+        border-top: none !important;
+        padding-top: 0 !important;
+    }
+}
 
