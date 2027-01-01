@@ -1482,5 +1482,44 @@ body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
     }
 }
 
+/* Temporarily hide Employment */
+.education-employment-grid > .education-employment-column:nth-child(2) {
+    display: none !important;
+}
+
+/* Let Education occupy the full width */
+.education-employment-grid {
+    grid-template-columns: 1fr !important;
+}
+
+#lab-members {
+  display: none !important;
+}
+
+a[href="#lab-members"] {
+  display: none !important;
+}
+
+
+
+/* Temporarily hide Lecturer */
+#lecturer-teaching {
+  display: none !important;
+}
+
+
+/* Hide recruitment banner below profile */
+#home + aside.recruitment-banner {
+    display: none !important;
+}
+/* Hide the entire Lab Members section */
+#lab-members {
+    display: none !important;
+}
+
+/* Hide Lab Members from navigation menu */
+#primary-nav a[href="#lab-members"] {
+    display: none !important;
+}
 
 
