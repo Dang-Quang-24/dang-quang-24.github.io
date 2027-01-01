@@ -1458,13 +1458,6 @@ body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
         gap: 35px;
     }
 
-    .education-employment-column + .education-employment-column {
-        border-left: none;
-        border-top: 1px solid var(--line);
-        padding-left: 0;
-        padding-top: 32px;
-    }
-}
 
     .education-employment-column + .education-employment-column {
         border-left: none;
@@ -1488,4 +1481,6 @@ body[data-theme="dark"] .lab-recruitment-intro { color: var(--muted); }
         padding-top: 0 !important;
     }
 }
+
+
 
